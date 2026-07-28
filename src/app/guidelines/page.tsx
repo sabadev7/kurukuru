@@ -73,7 +73,7 @@ export default function GuidelinesPage() {
 
         {/* section 1 — who is this for */}
         <Section
-          emoji="🌍"
+          emoji=""
           title="Who Is Kuru-Kuru For?"
           content={[
             "Kuru-Kuru is for everyone — every city, every country, every background. This is a global idea built on a simple human truth: we all have something to give, and someone out there needs exactly that thing.",
@@ -83,7 +83,7 @@ export default function GuidelinesPage() {
 
         {/* section 2 — what can be listed */}
         <Section
-          emoji="📦"
+          emoji=""
           title="What Can Be Donated?"
           content={[
             "You can list items that have genuine value to someone else — things you believe can make a real difference in another person's life.",
@@ -99,7 +99,7 @@ export default function GuidelinesPage() {
 
         {/* section 3 — strictly not allowed */}
         <Section
-          emoji="🚫"
+          emoji=""
           title="What Is Strictly Not Allowed?"
           highlight
           content={[
@@ -116,7 +116,7 @@ export default function GuidelinesPage() {
 
         {/* section 4 — community conduct */}
         <Section
-          emoji="🤝"
+          emoji=""
           title="How We Treat Each Other"
           content={[
             "This community is only as strong as its respect for one another. No gender, race, age, background, or status is prioritised here — everyone stands equal, both as a giver and as a receiver.",
@@ -132,7 +132,7 @@ export default function GuidelinesPage() {
 
         {/* section 5 — consequences */}
         <Section
-          emoji="⚖️"
+          emoji=""
           title="What Happens If Rules Are Broken?"
           content={[
             "We believe in second chances — but not at the cost of the community.",
